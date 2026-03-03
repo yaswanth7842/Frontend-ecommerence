@@ -1,0 +1,129 @@
+
+/* Reset & base */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.signup-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Page wrapper */
+.signup-page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form */
+.signup-form {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading */
+.signup-title {
+  font-size: 36px;
+  color: #111827;
+}
+
+.signup-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* Input wrapper */
+.signup-input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid rgba(209, 213, 219, 0.6);
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* Input */
+.signup-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  background: transparent;
+  color: #6b7280;
+}
+
+.signup-input input::placeholder {
+  color: #9ca3af;
+}
+
+/* Checkbox row */
+.signup-options {
+  width: 100%;
+  margin-top: 28px;
+  font-size: 14px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  height: 44px;
+  margin-top: 32px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.signup-btn:hover {
+  opacity: 0.9;
+}
+
+/* Footer text */
+.signup-footer {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.signup-footer a {
+  color: #818cf8;
+  text-decoration: none;
+}
+
+.signup-footer a:hover {
+  text-decoration: underline;
+}
+/* 🔒 FIX ICON OVERLAY ISSUE */
+.signup-input img {
+  width: 16px !important;
+  height: 16px !important;
+  position: static !important;
+}
+
+.signup-input svg {
+  width: 16px !important;
+  height: 16px !important;
+  position: static !important;
+}
+
